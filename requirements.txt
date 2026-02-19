@@ -3,3 +3,7 @@ langchain-core
 langchain_community
 langchain-groq
 python-dotenv
+pypdf
+langchain-huggingface
+sentence_transformers
+langchain-chroma
